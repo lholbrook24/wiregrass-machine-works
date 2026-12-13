@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a Quote | Wiregrass Machine Works</title>
+<meta name="description" content="Send your drawing, CAD file or photos and get a clear quote for CNC, lathe or 3D printed parts.">
+<link rel="canonical" href="https://wiregrassmachineworks.com/quote.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Request a Quote | Wiregrass Machine Works">
+<meta property="og:description" content="Send your drawing, CAD file or photos and get a clear quote for CNC, lathe or 3D printed parts.">
+<meta property="og:url" content="https://wiregrassmachineworks.com/quote.html">
+<meta property="og:image" content="https://wiregrassmachineworks.com/assets/img/og-image.png">
+<meta name="theme-color" content="#0f2539">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Saira+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Wiregrass Machine Works home">
+      <img src="/assets/img/gear-emblem-reverse.png" alt="" width="52" height="52">
+      <span>Wiregrass<small>Machine Works</small></span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/services.html">Services</a>
+      <a href="/about.html">About & Contact</a>
+      <a class="btn" href="/quote.html" aria-current="page">Request a Quote</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero"><div class="wrap">
+  <p class="eyebrow">Request a quote</p>
+  <h1>Tell us about your part</h1>
+  <p>Fill this out and it will open an email to us with your details filled in. Attach your drawings, CAD files or photos to that email and hit send.</p>
+</div></section>
+
+<section class="band">
+  <div class="wrap split">
+    <form class="quote" id="quote-form" action="mailto:Logan@wiregrassmachineworks.com" method="post" enctype="text/plain">
+      <div class="row">
+        <div class="field"><label for="q-name">Your name</label><input id="q-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="q-company">Company <span class="opt">(optional)</span></label><input id="q-company" name="company" autocomplete="organization"></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="q-phone">Phone <span class="opt">(optional)</span></label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+      </div>
+      <fieldset>
+        <legend>What kind of work?</legend>
+        <div class="choices">
+          <label><input type="checkbox" name="process" value="CNC milling"> CNC milling</label>
+          <label><input type="checkbox" name="process" value="Lathe / turning"> Lathe / turning</label>
+          <label><input type="checkbox" name="process" value="3D printing"> 3D printing</label>
+          <label><input type="checkbox" name="process" value="Not sure"> Not sure</label>
+        </div>
+      </fieldset>
+      <div class="row">
+        <div class="field"><label for="q-material">Material <span class="opt">(if known)</span></label><input id="q-material" name="material" placeholder="e.g. 6061 aluminum, 304 stainless, PETG"></div>
+        <div class="field"><label for="q-qty">Quantity</label><input id="q-qty" name="quantity" placeholder="e.g. 4" required></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="q-date">Needed by <span class="opt">(optional)</span></label><input id="q-date" name="needed_by" type="date"></div>
+        <div class="field"><label for="q-ship">Delivery</label>
+          <select id="q-ship" name="delivery"><option>Pick up / local delivery (Dothan area)</option><option>Ship to me</option><option>Not sure yet</option></select></div>
+      </div>
+      <div class="field"><label for="q-desc">Describe the part</label>
+        <textarea id="q-desc" name="description" required placeholder="What is it, what does it do, key dimensions or tolerances, finish, anything else we should know."></textarea></div>
+      <div class="field"><label><input type="checkbox" name="repeat" value="yes" style="width:auto;margin-right:8px">This is a part I will need again</label></div>
+      <button class="btn" type="submit">Open Email &amp; Attach Files</button>
+      <div class="form-msg note" id="form-msg" role="status">
+        Your email app should now be open with the details filled in. <strong>Attach your drawings or photos, then hit send.</strong>
+        If nothing opened, email us directly at <a href="mailto:Logan@wiregrassmachineworks.com">Logan@wiregrassmachineworks.com</a> and paste in your details.
+      </div>
+    </form>
+    <div>
+      <h2>Prefer plain email?</h2>
+      <p>That works too. Send your files and a short description to:</p>
+      <p><a class="btn dark" href="mailto:Logan@wiregrassmachineworks.com?subject=Quote%20request">Logan@wiregrassmachineworks.com</a></p>
+      <h3 style="margin-top:28px">Helpful to include</h3>
+      <ul class="check">
+        <li>PDF drawing or CAD file (STEP, IGES, STL, DXF)</li>
+        <li>Photos of the part, with a ruler in the shot</li>
+        <li>Quantity and need-by date</li>
+        <li>Material and finish, if known</li>
+      </ul>
+      <p class="note">Large files? Share a Google Drive, Dropbox or WeTransfer link in your email. We keep your drawings private and only share them with the shop making your part.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <img src="/assets/img/service-plate-reverse.png" alt="Wiregrass Machine Works" width="220">
+      <p>CNC machining, lathe work and 3D printing for the shops, plants and people of the Wiregrass. Based in Dothan, Alabama.</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/services.html">Services</a></li>
+        <li><a href="/quote.html">Request a Quote</a></li>
+        <li><a href="/about.html">About &amp; Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:Logan@wiregrassmachineworks.com">Logan@wiregrassmachineworks.com</a></li>
+        <li>Dothan, Alabama</li>
+        <li>Serving about 100 miles around, and shipping nationwide</li>
+      </ul>
+    </div>
+    <p class="legal">&copy; <span id="yr">2026</span> Wiregrass Machine Works. Dothan, AL.</p>
+  </div>
+</footer>
+<script src="/assets/js/site.js"></script>
+</body>
+</html>
