@@ -5,7 +5,7 @@ Static site for **wiregrassmachineworks.com**, served by GitHub Pages from the `
 ## Pages
 - `index.html` home
 - `services.html` CNC, lathe, 3D printing
-- `quote.html` quote request (opens a prefilled email to Logan@wiregrassmachineworks.com; customer attaches files)
+- `quote.html` quote request with file upload (posts to the Apps Script in `apps-script/`, falls back to email if not set up)
 - `about.html` about + contact
 - `404.html`
 
@@ -18,4 +18,4 @@ The header and footer are repeated in each page, so change all five if you edit 
 ## To do
 - Add phone number once the Google Voice number is set up
 - Add real job photos as work comes in
-- Swap the email-based quote form for a form service with file upload if volume grows
+- Quote form posts to a Google Apps Script web app (apps-script/Code.gs) set in assets/js/config.js; analytics ID also goes there
