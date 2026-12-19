@@ -133,7 +133,8 @@ legend{font-weight:600;margin-bottom:6px;font-size:1rem}
 
 /* Footer */
 .foot{background:#0a1a29;color:#b7c4d1;padding:48px 0 28px;font-size:1rem}
-.foot .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+.foot .wrap{display:grid;grid-template-columns:1.3fr .8fr 1.1fr 1.1fr;gap:32px}
+@media (max-width:1000px){.foot .wrap{grid-template-columns:1fr 1fr}}
 .foot img{width:220px;margin-bottom:12px}
 .foot h4{color:#fff;font-size:1.1rem;letter-spacing:.08em}
 .foot a{color:#dfe7ee;text-decoration:none}
@@ -146,3 +147,22 @@ legend{font-weight:600;margin-bottom:6px;font-size:1rem}
 .file-list{font-size:.95rem;color:var(--muted);margin:8px 0 0}
 .form-msg.err{border-left-color:var(--red)}
 button[disabled]{opacity:.6;cursor:wait}
+
+/* Parts showcase */
+.card.product{display:flex;flex-direction:column}
+.card.product ul{margin-bottom:14px}
+.card.product .tip{font-size:.98rem;margin-top:auto}
+.card.product .btn{align-self:flex-start;font-size:1.05rem;padding:11px 20px}
+.card.product:target{border-top-color:var(--red);box-shadow:0 0 0 3px rgba(168,17,27,.2)}
+.minis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;padding:0;margin:0}
+.minis a{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--steel-2);border-left:4px solid var(--red);border-radius:var(--radius);padding:14px 16px;text-decoration:none;color:var(--navy);font-family:var(--head);font-weight:700;text-transform:uppercase;letter-spacing:.03em;font-size:1.15rem;line-height:1.15}
+.minis a:hover{border-color:var(--red);color:var(--red)}
+.minis .icon{width:42px;height:42px;margin:0;flex:none}
+.minis .icon svg{width:22px;height:22px}
+@media (max-width:900px){.minis{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.minis{grid-template-columns:1fr}}
+.faq{background:#fff;border:1px solid var(--steel-2);border-radius:var(--radius);padding:22px 24px}
+.faq h3{font-size:1.25rem}
+.faq p{margin:0;color:var(--muted)}
+.product-pick{border-left-color:var(--red);margin-bottom:20px}
+.product-pick a{margin-left:6px}

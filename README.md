@@ -5,6 +5,8 @@ Static site for **wiregrassmachineworks.com**, served by GitHub Pages from the `
 ## Pages
 - `index.html` home
 - `services.html` CNC, lathe, 3D printing
+- `parts.html` quick-turn parts showcase; each card links to `quote.html?product=<slug>`, which pre-fills the form (product list lives in `assets/js/site.js`)
+- Local SEO pages: `cnc-machining-dothan-al.html`, `cnc-turning-lathe-dothan-al.html`, `3d-printing-dothan-al.html`, `custom-metal-parts-wiregrass.html` (each has LocalBusiness, Service, FAQ and breadcrumb schema)
 - `quote.html` quote request with file upload (posts to the Apps Script in `apps-script/`, falls back to email if not set up)
 - `about.html` about + contact
 - `404.html`
@@ -13,7 +15,7 @@ Styles in `assets/css/site.css`, small script in `assets/js/site.js`, logos and 
 
 ## Editing
 Edit the HTML directly on GitHub (pencil icon) and commit. GitHub Pages republishes in about a minute.
-The header and footer are repeated in each page, so change all five if you edit them.
+The header and footer are repeated in each page, so change every page if you edit them. Add any new page to `sitemap.xml`.
 
 ## To do
 - Add phone number once the Google Voice number is set up
