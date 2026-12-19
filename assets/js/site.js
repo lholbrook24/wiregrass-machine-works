@@ -32,6 +32,27 @@ function track(name,params){ if(window.gtag) gtag('event',name,params||{}); }
   var fileInput=document.getElementById('q-files'), list=document.getElementById('file-list');
   var MAX_FILES=10, MAX_BYTES=25*1024*1024;
 
+  // Pre-select a product when arriving from /parts.html?product=...
+  var PRODUCTS={
+    'nameplates':['Nameplates & engraved tags','Laser engraving','Text or logo, plate size, material (aluminum, stainless, brass, plastic), mounting holes or adhesive, quantity.'],
+    'spacers-bushings':['Spacers & bushings','Lathe / turning','Outside diameter, inside diameter, length, material, tolerance on the bore if it matters, quantity.'],
+    'pins-collars':['Pins & shaft collars','Lathe / turning','Diameter, length, material, any holes, grooves or threads, collar style (set-screw or split), quantity.'],
+    '3d-prints':['3D printed parts','3D printing','What the part does, rough size, where it will be used (heat, sun, oil, impact), color if it matters. Attach an STL/STEP file or photos.'],
+    'brackets-plates':['Brackets & plates','CNC milling','Material and thickness, overall size, hole sizes and locations, bends or finish. Attach a DXF, drawing or sketch.'],
+    'replacement-parts':['Replacement part from a sample','Not sure','What the part is from, what it does, how it failed, and whether you can mail it in. Attach clear photos with a ruler in the shot.']
+  };
+  (function(){
+    var key=(new URLSearchParams(location.search).get('product')||'').toLowerCase(), p=PRODUCTS[key];
+    if(!p) return;
+    var box=document.getElementById('product-pick'), desc=document.getElementById('q-desc');
+    box.innerHTML='Quoting: <strong></strong> <a href="/parts.html">Change</a>';
+    box.querySelector('strong').textContent=p[0]; box.hidden=false;
+    [].forEach.call(f.querySelectorAll('input[name=process]'),function(c){ if(c.value===p[1]) c.checked=true; });
+    if(!desc.value) desc.value='Product: '+p[0]+'\n\n';
+    desc.placeholder=p[2];
+    track('select_item',{item_id:key,item_name:p[0]});
+  })();
+
   function show(html,err){ msg.innerHTML=html; msg.classList.add('show'); msg.classList.toggle('err',!!err); }
   function mb(n){ return (n/1048576).toFixed(1)+' MB'; }
   fileInput.addEventListener('change',function(){
