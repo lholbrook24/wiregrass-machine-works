@@ -40,6 +40,7 @@ function track(name,params){ if(window.gtag) gtag('event',name,params||{}); }
     '3d-prints':['3D printed parts','3D printing','What the part does, rough size, where it will be used (heat, sun, oil, impact), color if it matters. Attach an STL/STEP file or photos.'],
     'brackets-plates':['Brackets & plates','CNC milling','Material and thickness, overall size, hole sizes and locations, bends or finish. Attach a DXF, drawing or sketch.'],
     'broken-part-match':['Broken Part Match (free estimate)','Not sure','What the part is from (make and model), what it does, how it failed, and key sizes if you have calipers. Attach photos with a ruler in the shot. Say if you want the old part back.'],
+    'spares-kit':['Spares kit','Not sure','Part name, how often it wears out, the quantities you want priced (for example 2, 5 and 10), and material if known. Attach a drawing or photos.'],
     'prototype-fast':['Prototype Fast','3D printing','What the part needs to do, rough size, and what it will be made of in the end. Attach a sketch, photos or CAD file.'],
     'replacement-parts':['Replacement part from a sample','Not sure','What the part is from, what it does, how it failed, and whether you can mail it in. Attach clear photos with a ruler in the shot.']
   };
